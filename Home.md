@@ -14,3 +14,4 @@ I made this bot for my discord community, and to practice java mostly.
 And I always thought that making his own stuff is the best work you can do :)
 
 ### 3. Commands
+[List](https://github.com/Simerron/EvilWizardBot/wiki/Commands)
